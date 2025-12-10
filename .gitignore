@@ -1,0 +1,33 @@
+cd ~/sign-translate
+
+cat <<EOF > .gitignore
+# Python
+venv/
+**/venv/
+__pycache__/
+*.pyc
+
+# Node / Next.js
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+.cache/
+**/.cache/
+
+# Build artifacts
+dist/
+build/
+
+# Models
+*.pt
+*.pkl
+*.onnx
+
+# Logs
+*.log
+
+# OS / Editor
+.DS_Store
+.env
+EOF
